@@ -26,7 +26,10 @@ These three are more important than any remaining copy change.
 2. **Organizations data-handling FAQ** — materials returned or destroyed on request,
    nothing pooled across clients, no participant data used for product development.
    Once published these are commitments, not marketing.
-3. **Individuals page — four working sessions** (Orientation wk1, Hypothesis wk3,
+3. **Organizations — performance data as an input.** Michael's redraft says existing
+   performance data can be taken in as one input. If so, participants should be told
+   that during the invitation, not discover it later. Confirm the consent language.
+4. **Individuals page — four working sessions** (Orientation wk1, Hypothesis wk3,
    Deep Interview wk4, Activation wk6). Three exist today; the orientation call is
    pending Michael's confirmation.
 
@@ -45,7 +48,12 @@ These three are more important than any remaining copy change.
   appears only on the home page, as definition.
 - Individual price $5,500 fixed. No refund clause, no public discount. Founding rate
   stays a private tool used in conversation.
-- Org pilots $18,000 (up to 8) / $25,000 (up to 14). No published expansion pricing.
-- Novelty of the cohort version disclosed in the organizations FAQ, not as a section.
+- Org engagements priced PER PARTICIPANT in bands (Michael's redraft, Aug 10):
+  6-8 -> $2,250/person; 9-14 -> $1,800/person; 15+ custom. Six-participant minimum.
+  **These numbers are proposed, not agreed.** They preserve the old totals ($18,000
+  at 8, ~$25,200 at 14). Confirm before publishing.
+- Novelty of the group version disclosed in the organizations FAQ, not as a section.
+- Footprint = the evidence a career left behind (input side). The brief is the output.
+  Do not use "footprint" to mean the finished narrative.
 - Client names anonymized site-wide.
 - Booking: https://calendar.app.google/cXtE6kuinW8QKPa48
