@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://footprintreview.com/</loc></url>
-  <url><loc>https://footprintreview.com/individuals.html</loc></url>
-  <url><loc>https://footprintreview.com/organizations.html</loc></url>
-  <url><loc>https://footprintreview.com/sample-brief.html</loc></url>
+  <url><loc>https://footprintreview.com/individuals</loc></url>
+  <url><loc>https://footprintreview.com/organizations</loc></url>
+  <url><loc>https://footprintreview.com/sample-brief</loc></url>
 </urlset>
