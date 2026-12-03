@@ -1,0 +1,4 @@
+[build]
+  publish = "."
+  # Keep root-level Markdown (AGENTS.md, CLAUDE.md) off the public site.
+  command = "rm -f *.md"

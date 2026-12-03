@@ -14,10 +14,12 @@ Anyone can read every file and the full git history. Don't commit internal notes
 | `individuals.html` | Private career strategy, for individuals |
 | `organizations.html` | Internal mobility research, for organizations |
 | `sample-brief.html` | Illustrative brief for a composite client |
+| `404.html` | Page Netlify serves for unknown URLs |
 | `styles.css` | Shared styles for every page |
+| `netlify.toml` | Netlify build settings |
 | `_headers` | Netlify response headers and caching |
 | `logo.svg`, `favicon.ico`, `og.png` | Logo, icon and social preview image (1200×630) |
-| `robots.txt` | Crawler rules |
+| `robots.txt`, `sitemap.xml` | Crawler rules and the list of public pages |
 
 ## Preview
 
@@ -31,15 +33,15 @@ Open http://localhost:8000. Check changed pages at desktop and phone widths (abo
 
 Pushing to `main` deploys to production through Netlify, usually within a minute. There is no staging step and no test suite, so preview first. Only push when the person you're working with has asked you to.
 
-Netlify publishes the repo root. Its build command, set in the Netlify dashboard, is `rm -f *.md`, which keeps root-level Markdown off the site. **Assume any other file you add will be public at footprintreview.com.**
+Netlify publishes the repo root. The build command in `netlify.toml`, `rm -f *.md`, keeps root-level Markdown off the site. **Assume any other file you add will be public at footprintreview.com.**
 
 ## Editing pages
 
-- **Shared markup is copied, not included.** A change to the head, top bar or footer has to be made in all four pages. The nav button's label and target, and `aria-current`, differ by page on purpose.
+- **Shared markup is copied, not included.** A change to the head, top bar or footer has to be made in every HTML page, including `404.html`. The nav button's label and target, and `aria-current`, differ by page on purpose.
 - **Repeated facts must match.** Before changing a price, session count, duration, booking link or email address, `grep` for it across `*.html`, including the meta descriptions.
 - **The sample ledger appears twice**, in full in `sample-brief.html` and shortened in `individuals.html`. Keep the rows and the totals in the text consistent.
-- **Links between pages are relative** (`individuals.html`, not `/individuals`) so pages also work opened as local files. Canonical and Open Graph URLs are absolute.
-- **New pages** need a title, description, canonical URL and Open Graph tags. Copy an existing page's head and update every value.
+- **Links between pages are relative** (`individuals.html`, not `/individuals`) so pages also work opened as local files. Canonical and Open Graph URLs are absolute. `404.html` is the exception: it can be served at any path, so its links and assets must start with `/`.
+- **New pages** need a title, description, canonical URL and Open Graph tags. Copy an existing page's head and update every value, then add the page to `sitemap.xml`.
 
 ## Styles
 
